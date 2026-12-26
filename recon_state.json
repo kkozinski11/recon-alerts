@@ -1,5 +1,14 @@
 {
-  "active": {},
+  "active": {
+    "AF303-01WSA": {
+      "aircraft": "AF303",
+      "mission": "01WSA",
+      "storm": "TRACK66",
+      "ob": 9,
+      "last_obs": "2026-12-26T21:43:00+00:00",
+      "last_heard": "2026-12-26T22:34:31.737159+00:00"
+    }
+  },
   "seen_files": [
     "AHONT1-KWBC.202610090453.txt",
     "AHONT1-KNHC.202610090459.txt",
@@ -1152,7 +1161,16 @@
     "AHONT1-KNHC.202612180059.txt",
     "AHONT1-KNHC.202612180109.txt",
     "AHONT1-KNHC.202612180119.txt",
-    "AHONT1-KNHC.202612180129.txt"
+    "AHONT1-KNHC.202612180129.txt",
+    "AHONT1-KNHC.202612262043.txt",
+    "AHONT1-KNHC.202612262044.txt",
+    "AHONT1-KNHC.202612262045.txt",
+    "AHONT1-KNHC.202612262053.txt",
+    "AHONT1-KNHC.202612262103.txt",
+    "AHONT1-KNHC.202612262113.txt",
+    "AHONT1-KNHC.202612262124.txt",
+    "AHONT1-KNHC.202612262133.txt",
+    "AHONT1-KNHC.202612262143.txt"
   ],
   "done": [
     "AF309-1209A",
@@ -1325,7 +1343,8 @@
     "REPNT3-KNHC.202612151857.txt",
     "REPNT3-KNHC.202612160026.txt",
     "REPNT3-KNHC.202612171735.txt",
-    "REPNT3-KNHC.202612171743.txt"
+    "REPNT3-KNHC.202612171743.txt",
+    "REPNT3-KNHC.202612262149.txt"
   ],
   "drop_keys": [
     "AF307-1009A-OB12-0906",
@@ -1454,6 +1473,8 @@
     "AF303-WXWXA-OB02-1518",
     "AF303-WXWXA-OB01-1600",
     "AF303-WXWXA-OB01-1717",
-    "AF303-WXWXA-OB02-1717"
+    "AF303-WXWXA-OB02-1717",
+    "AF303-01WSA-OB02-2621",
+    "AF303-01WSA-OB05-2622"
   ]
 }
