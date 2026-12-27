@@ -1,5 +1,14 @@
 {
-  "active": {},
+  "active": {
+    "AF303-02WSA": {
+      "aircraft": "AF303",
+      "mission": "02WSA",
+      "storm": "TRACK65",
+      "ob": 13,
+      "last_obs": "2026-12-27T20:27:00+00:00",
+      "last_heard": "2026-12-27T20:51:35.707605+00:00"
+    }
+  },
   "seen_files": [
     "AHONT1-KWBC.202610090453.txt",
     "AHONT1-KNHC.202610090459.txt",
@@ -1182,7 +1191,20 @@
     "AHONT1-KNHC.202612270043.txt",
     "AHONT1-KNHC.202612270053.txt",
     "AHONT1-KNHC.202612270847.txt",
-    "AHONT1-KNHC.202612270848.txt"
+    "AHONT1-KNHC.202612270848.txt",
+    "AHONT1-KNHC.202612271827.txt",
+    "AHONT1-KNHC.202612271837.txt",
+    "AHONT1-KNHC.202612271847.txt",
+    "AHONT1-KNHC.202612271857.txt",
+    "AHONT1-KNHC.202612271907.txt",
+    "AHONT1-KNHC.202612271917.txt",
+    "AHONT1-KNHC.202612271932.txt",
+    "AHONT1-KNHC.202612271937.txt",
+    "AHONT1-KNHC.202612271947.txt",
+    "AHONT1-KNHC.202612271957.txt",
+    "AHONT1-KNHC.202612272007.txt",
+    "AHONT1-KNHC.202612272017.txt",
+    "AHONT1-KNHC.202612272027.txt"
   ],
   "done": [
     "AF309-1209A",
