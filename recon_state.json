@@ -1,14 +1,5 @@
 {
-  "active": {
-    "AF303-01WSA": {
-      "aircraft": "AF303",
-      "mission": "01WSA",
-      "storm": "TRACK66",
-      "ob": 9,
-      "last_obs": "2026-12-27T00:53:00+00:00",
-      "last_heard": "2026-12-27T02:10:08.540448+00:00"
-    }
-  },
+  "active": {},
   "seen_files": [
     "AHONT1-KWBC.202610090453.txt",
     "AHONT1-KNHC.202610090459.txt",
@@ -1212,7 +1203,8 @@
     "AF304-WXWXA",
     "NOAA3-WXWXA",
     "AF309-WXWXA",
-    "AF303-WXWXA"
+    "AF303-WXWXA",
+    "AF303-01WSA"
   ],
   "pod_hash": "3a9bf33d4506ce365acc5e7af0253da81a8a6251548992323a92c553bba0088a",
   "seen_drops": [
