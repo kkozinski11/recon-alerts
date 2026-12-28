@@ -5,8 +5,8 @@
       "mission": "02WSA",
       "storm": "TRACK65",
       "ob": 13,
-      "last_obs": "2026-12-28T00:10:00+00:00",
-      "last_heard": "2026-12-28T00:29:23.080093+00:00"
+      "last_obs": "2026-12-28T00:37:00+00:00",
+      "last_heard": "2026-12-28T07:15:37.717525+00:00"
     }
   },
   "seen_files": [
@@ -1226,7 +1226,10 @@
     "AHONT1-KNHC.202612272337.txt",
     "AHONT1-KNHC.202612272347.txt",
     "AHONT1-KNHC.202612272357.txt",
-    "AHONT1-KNHC.202612280010.txt"
+    "AHONT1-KNHC.202612280010.txt",
+    "AHONT1-KNHC.202612280017.txt",
+    "AHONT1-KNHC.202612280027.txt",
+    "AHONT1-KNHC.202612280037.txt"
   ],
   "done": [
     "AF309-1209A",
@@ -1420,7 +1423,8 @@
     "REPNT3-KNHC.202612272223.txt",
     "REPNT3-KNHC.202612272233.txt",
     "REPNT3-KNHC.202612272329.txt",
-    "REPNT3-KNHC.202612272358.txt"
+    "REPNT3-KNHC.202612272358.txt",
+    "REPNT3-KNHC.202612280028.txt"
   ],
   "drop_keys": [
     "AF307-1009A-OB12-0906",
